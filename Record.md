@@ -1,4 +1,4 @@
-- *id* _string_
+- **id** _string_
 
 - **user_id** _string_
 - **date** _DateTime_
