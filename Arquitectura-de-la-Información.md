@@ -1,3 +1,3 @@
 ## Entidades
 
-- *[Record](Record)* - _Registro_
+- **[Record](Record)** - _Registro_
