@@ -6,3 +6,4 @@
 - **[Concepto](Concept)** - _Concept_
 - **[Record](Record)** - _Registro_
 - **[Instruction](Instruction)** - _Instrucción_
+- **[Role](Role)** - _Rol_

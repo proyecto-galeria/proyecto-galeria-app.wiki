@@ -1,0 +1,3 @@
+- **id** - UUID
+- **name** - String
+- **capabilities** - String[]

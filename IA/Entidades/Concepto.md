@@ -1,0 +1,4 @@
+- **id** - UUID
+- **name** - String
+- **description** - String
+- **location** - Location

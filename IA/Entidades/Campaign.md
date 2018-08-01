@@ -1,0 +1,6 @@
+- **id** - UUID
+- **name** - String
+- **client** - User -> UUID
+- **start_date** - DateTime
+- **end_date** - DateTime
+- **concepts** - Concept->UUID[]

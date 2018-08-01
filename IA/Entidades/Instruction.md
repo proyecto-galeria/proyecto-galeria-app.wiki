@@ -1,0 +1,5 @@
+- **id** - UUID
+- **user** - User
+- **description** - String
+- **date** - DateTime
+- **concept** - Concept

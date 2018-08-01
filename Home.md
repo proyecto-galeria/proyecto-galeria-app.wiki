@@ -1,1 +1,1 @@
-- [Arquitectura de la Información](https://github.com/proyecto-galeria/proyecto-galeria-app/wiki/Arquitectura-de-la-Informaci%C3%B3n)
+- [Arquitectura de la Información](https://github.com/proyecto-galeria/proyecto-galeria-app/wiki/IA/Arquitectura-de-la-Informaci%C3%B3n)
