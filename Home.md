@@ -1,2 +1,2 @@
 - [Arquitectura de la Información](https://github.com/proyecto-galeria/proyecto-galeria-app/wiki/Arquitectura-de-la-Informaci%C3%B3n)
-- [[Secciones|Secciones]]
+- [[Sections|Sections]]
