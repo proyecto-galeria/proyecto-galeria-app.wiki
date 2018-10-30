@@ -1,2 +1,2 @@
-- [Mi Perfil](Mi Perfil)
+- [[Mi Perfil|Mi Perfil]]
   - [Mis puntuaciones](Mis Puntuaciones)
